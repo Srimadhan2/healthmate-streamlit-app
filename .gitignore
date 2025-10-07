@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folder
+myenv/
+
+# Database file
+healthmate.db
+
+# User-uploaded files and vector stores
+user_uploaded_files/
+faiss_vector_stores/
